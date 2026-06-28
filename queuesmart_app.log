@@ -1,0 +1,62 @@
+[2026-05-18 08:26:11] [ERROR] Login error - Exception: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+[2026-05-18 08:26:42] [ERROR] Login error - Exception: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+[2026-05-18 08:28:37] [ERROR] Registration error for email: rijandahal97@gmail.com - Exception: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+[2026-05-18 08:38:27] [INFO] New user registered: rijandahal97@gmail.com (Role: CUSTOMER)
+[2026-05-18 08:39:11] [INFO] Failed login attempt for email: rijandahal97@gmail.com
+[2026-05-18 08:39:48] [INFO] Failed login attempt for email: rijandahal97@gmail.com
+[2026-05-18 08:40:34] [ERROR] Registration error for email: rijandahal97@gmail.com - Exception: An account with this email already exists.
+[2026-05-18 08:41:10] [INFO] Failed login attempt for email: rijandahal97@gmail.com
+[2026-05-18 08:42:30] [INFO] New user registered: acharyarekha58@gmail.com (Role: CUSTOMER)
+[2026-05-18 08:42:34] [INFO] Successful login for user ID: 7 Role: CUSTOMER
+[2026-05-18 08:43:43] [ERROR] Registration error for email: acharyarekha58@gmail.com - Exception: An account with this email already exists.
+[2026-05-18 08:44:06] [INFO] New user registered: rijandahal58@gmail.com (Role: CUSTOMER)
+[2026-05-18 08:44:55] [ERROR] Registration error for email: rijandahal58@gmail.com - Exception: An account with this email already exists.
+[2026-05-18 08:45:10] [ERROR] Registration error for email: rijandahal58@gmail.com - Exception: An account with this email already exists.
+[2026-05-18 08:45:56] [ERROR] Registration error for email: dahalgaccha22@gmail.com - Exception: An account with this phone number already exists.
+[2026-05-18 08:46:29] [INFO] New user registered: dahalgaccha22@gmail.com (Role: CUSTOMER)
+[2026-05-18 08:50:35] [INFO] Successful login for user ID: 8 Role: CUSTOMER
+[2026-05-18 08:56:55] [INFO] Successful login for user ID: 8 Role: CUSTOMER
+[2026-05-18 08:57:59] [ERROR] Registration error for email: rijandahal58@gmail.com - Exception: An account with this email already exists.
+[2026-05-18 08:58:48] [INFO] New user registered: rijandahal6q2@gmail.com (Role: PROVIDER)
+[2026-05-18 08:59:15] [INFO] Successful login for user ID: 8 Role: CUSTOMER
+[2026-05-18 09:06:14] [ERROR] Login error - Exception: Access denied for user 'root'@'localhost' (using password: NO)
+[2026-05-18 09:07:24] [ERROR] Login error - Exception: Access denied for user 'root'@'localhost' (using password: NO)
+[2026-05-18 09:08:59] [ERROR] Login error - Exception: Access denied for user 'root'@'localhost' (using password: NO)
+[2026-05-18 09:10:21] [INFO] Successful login for user ID: 8 Role: CUSTOMER
+[2026-05-18 09:11:36] [INFO] Successful login for user ID: 1 Role: ADMIN
+[2026-05-18 09:14:15] [INFO] Failed login attempt for email: provider@qs.com
+[2026-05-18 09:14:34] [INFO] Failed login attempt for email: provider@qs.com
+[2026-05-18 09:15:15] [INFO] Failed login attempt for email: clinic@qs.com
+[2026-05-18 09:16:15] [INFO] Failed login attempt for email: dipisha@qs.com
+[2026-05-18 09:16:18] [INFO] Successful login for user ID: 1 Role: ADMIN
+[2026-05-18 09:50:24] [INFO] Successful login for user ID: 4 Role: CUSTOMER
+[2026-05-18 09:51:28] [INFO] Successful login for user ID: 2 Role: PROVIDER
+[2026-05-18 09:53:11] [INFO] Successful login for user ID: 5 Role: CUSTOMER
+[2026-05-18 09:53:47] [INFO] Successful login for user ID: 1 Role: ADMIN
+[2026-05-18 11:15:21] [INFO] Successful login for user ID: 1 Role: ADMIN
+[2026-05-18 11:15:30] [INFO] Failed login attempt for email: rijandahal58@gmail.com
+[2026-05-18 11:15:38] [INFO] Failed login attempt for email: rijandahal58@gmail.com
+[2026-05-18 11:15:42] [INFO] Successful login for user ID: 1 Role: ADMIN
+[2026-06-24 21:20:06] [ERROR] Login error - Exception: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+[2026-06-24 21:22:33] [INFO] Failed login attempt for email: rijandahal97@gmail.com
+[2026-06-24 21:22:38] [INFO] Failed login attempt for email: rijandahal97@gmail.com
+[2026-06-24 21:22:47] [INFO] Failed login attempt for email: rijandahal97@gmail.com
+[2026-06-24 21:23:05] [INFO] Failed login attempt for email: rekhaacharya578@gmail.com
+[2026-06-24 21:24:44] [INFO] New user registered: rijandahal97@gmail.com (Role: CUSTOMER)
+[2026-06-24 21:24:51] [INFO] Successful login for user ID: 6 Role: CUSTOMER
+[2026-06-24 21:26:10] [INFO] New user registered: rekhaacharya578@gmail.com (Role: PROVIDER)
+[2026-06-24 21:26:36] [INFO] Successful login for user ID: 6 Role: CUSTOMER
+[2026-06-24 21:28:10] [ERROR] Registration error for email: rekhaacharya578@gmail.com - Exception: An account with this email already exists.
+[2026-06-24 21:30:20] [INFO] Successful login for user ID: 1 Role: ADMIN
+[2026-06-26 13:22:14] [INFO] Successful login for user ID: 1 Role: ADMIN
+[2026-06-26 13:23:43] [INFO] Successful login for user ID: 7 Role: PROVIDER
+[2026-06-26 13:24:26] [INFO] Successful login for user ID: 7 Role: PROVIDER
+[2026-06-26 13:24:44] [INFO] Successful login for user ID: 6 Role: CUSTOMER
